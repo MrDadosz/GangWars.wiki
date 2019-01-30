@@ -1,1 +1,1 @@
-Welcome to the GangWars wiki!
+Użyj tabeli po prawej stronie.
