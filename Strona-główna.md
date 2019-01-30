@@ -1,0 +1,1 @@
+Użyj tabeli po prawej stronie.
